@@ -15,10 +15,6 @@
      "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error unknown (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
      "state": "broken"
     },
-    "4415": {
-     "output": "ok: built repro.main -> out\nreceived 977 of 1000\nreceived 970 of 1000\nreceived 988 of 1000\nreceived 964 of 1000\nreceived 991 of 1000",
-     "state": "broken"
-    },
     "4424": {
      "output": "error: [lower] rejected emit: cc exit 1: .blood/store-main/k2-objects/scratch-2675-18406201938541997876/tmp-2675-189704252228344119/f617b1a0c991ebec24c910862fbc830f98e15d682d375d9038c9b0c90a10f55d.ll:220:28: error: expected type\n  220 |   %gep_s_0 = getelementptr nuw i8, ptr %arg_0_ptr, i32 %gepi_s_0\n      |                            ^\n1 error generated.\n (shard_240)",
      "state": "unknown"
