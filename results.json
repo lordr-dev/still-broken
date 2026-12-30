@@ -1,0 +1,335 @@
+{
+ "closed": [],
+ "releases": {
+  "0.0.19": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change#0a51ac81a9bb (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error unknown (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "unknown"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 977 of 1000\nreceived 970 of 1000\nreceived 988 of 1000\nreceived 964 of 1000\nreceived 991 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "error: [lower] rejected emit: cc exit 1: .blood/store-main/k2-objects/scratch-2675-18406201938541997876/tmp-2675-189704252228344119/f617b1a0c991ebec24c910862fbc830f98e15d682d375d9038c9b0c90a10f55d.ll:220:28: error: expected type\n  220 |   %gep_s_0 = getelementptr nuw i8, ptr %arg_0_ptr, i32 %gepi_s_0\n      |                            ^\n1 error generated.\n (shard_240)",
+     "state": "unknown"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins#ad6624af1f63 (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: official package 'html' not found in workspace.blood of fetched repository",
+     "state": "unknown"
+    }
+   },
+   "date": "2026-12-22"
+  },
+  "0.0.20": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change#0a51ac81a9bb (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error unknown (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "unknown"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 959 of 1000\nreceived 982 of 1000\nreceived 985 of 1000\nreceived 986 of 1000\nreceived 987 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "error: [lower] rejected emit: cc exit 1: .blood/store-main/k2-objects/scratch-2969-14115240184603886905/tmp-2969-15154141465056766409/69bed619ee1e145a0b6fa987940cfbf2bfe89e9163677350319afe50c1023a58.ll:220:28: error: expected type\n  220 |   %gep_s_0 = getelementptr nuw i8, ptr %arg_0_ptr, i32 %gepi_s_0\n      |                            ^\n1 error generated.\n (shard_240)",
+     "state": "unknown"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins#ad6624af1f63 (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: official package 'html' not found in workspace.blood of fetched repository",
+     "state": "unknown"
+    }
+   },
+   "date": "2026-12-23"
+  },
+  "0.0.21": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change#0a51ac81a9bb (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 956 of 1000\nreceived 960 of 1000\nreceived 962 of 1000\nreceived 968 of 1000\nreceived 985 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins#ad6624af1f63 (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: official package 'html' not found in workspace.blood of fetched repository",
+     "state": "unknown"
+    }
+   },
+   "date": "2026-12-23"
+  },
+  "0.0.22": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change#0a51ac81a9bb (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 982 of 1000\nreceived 981 of 1000\nreceived 977 of 1000\nreceived 980 of 1000\nreceived 989 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins#ad6624af1f63 (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: official package 'html' not found in workspace.blood of fetched repository",
+     "state": "unknown"
+    }
+   },
+   "date": "2026-12-24"
+  },
+  "0.0.23": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change#0a51ac81a9bb (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 975 of 1000\nreceived 976 of 1000\nreceived 978 of 1000\nreceived 977 of 1000\nreceived 989 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins#ad6624af1f63 (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: 1 verified dependencies\nblood crash: SIGSEGV (signal 11) addr=0x7ffdb2e25f68 (possible stack overflow)\nbacktrace:\n  #0 repro_repro.html.escape_text (0x55975075c32b)\n  #1 repro_repro.html.escape_text (0x55975075c374)\n  [... 1023 frames repeated ...]",
+     "state": "broken"
+    }
+   },
+   "date": "2026-12-25"
+  },
+  "0.0.24": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 911 of 1000\nreceived 990 of 1000\nreceived 992 of 1000\nreceived 984 of 1000\nreceived 976 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: 1 verified dependencies\nblood crash: SIGSEGV (signal 11) addr=0x7ffc5885cfd8 (possible stack overflow)\nbacktrace:\n  #0 repro_repro.html.escape_text (0x56492c193530)\n  #1 repro_repro.html.escape_text (0x56492c193534)\n  [... 1023 frames repeated ...]",
+     "state": "broken"
+    }
+   },
+   "date": "2026-12-26"
+  },
+  "0.0.25": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 984 of 1000\nreceived 978 of 1000\nreceived 981 of 1000\nreceived 980 of 1000\nreceived 983 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: 1 verified dependencies\nblood crash: SIGSEGV (signal 11) addr=0x7ffec8bfbf78 (possible stack overflow)\nbacktrace:\n  #0 repro_repro.html.escape_text (0x560174ceb4eb)\n  #1 repro_repro.html.escape_text (0x560174ceb534)\n  [... 1023 frames repeated ...]",
+     "state": "broken"
+    }
+   },
+   "date": "2026-12-27"
+  },
+  "0.0.26": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 972 of 1000\nreceived 958 of 1000\nreceived 947 of 1000\nreceived 975 of 1000\nreceived 959 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: 1 verified dependencies\nblood crash: SIGSEGV (signal 11) addr=0x7fff7d798f88 (possible stack overflow)\nbacktrace:\n  #0 repro_repro.html.escape_text (0x560d3541664b)\n  #1 repro_repro.html.escape_text (0x560d35416678)\n  [... 1023 frames repeated ...]",
+     "state": "broken"
+    }
+   },
+   "date": "2026-12-28"
+  },
+  "0.0.27": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 963 of 1000\nreceived 989 of 1000\nreceived 976 of 1000\nreceived 986 of 1000\nreceived 982 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: 1 verified dependencies\nblood crash: SIGSEGV (signal 11) addr=0x7ffc0b812f88 (possible stack overflow)\nbacktrace:\n  #0 repro_repro.html.escape_text (0x55e1c33f41eb)\n  #1 repro_repro.html.escape_text (0x55e1c33f4218)\n  [... 1023 frames repeated ...]",
+     "state": "broken"
+    }
+   },
+   "date": "2026-12-30"
+  },
+  "0.0.28": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 982 of 1000\nreceived 988 of 1000\nreceived 996 of 1000\nreceived 978 of 1000\nreceived 982 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: 1 verified dependencies\nblood crash: SIGSEGV (signal 11) addr=0x7ffc70806f88 (possible stack overflow)\nbacktrace:\n  #0 repro_repro.html.escape_text (0x563e763571eb)\n  #1 repro_repro.html.escape_text (0x563e76357218)\n  [... 1023 frames repeated ...]",
+     "state": "broken"
+    }
+   },
+   "date": "2026-12-30"
+  }
+ }
+}
