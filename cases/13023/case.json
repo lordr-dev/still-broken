@@ -3,7 +3,7 @@
   "title": "A speed hint changes what the program does",
   "summary": "Marking a function @inline is meant to affect speed only. Here it makes an error skip the fallback value written for it.",
   "expected": "The fallback value, 7, is used either way.",
-  "broken": "returned error repro\\.Bad",
+  "broken": "returned error (?:repro\\.Bad|unknown) \\(tag 1\\)",
   "fixed": "^ok .*passed=1 failed=0",
   "example_broken": "blood failure: test repro returned error repro.Bad (tag 1), propagated by '?' or 'fail'\nlisted=0 picked=1 executed=1 passed=0 failed=1\n",
   "example_fixed": "ok listed=0 picked=1 executed=1 passed=1 failed=0\n"
