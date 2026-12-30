@@ -1,0 +1,10 @@
+{
+  "issue": 8515,
+  "title": "A dependency silently replaces your private setting",
+  "summary": "An app has a private setting of 9000. A package it uses has a public one with the same name set to 8080. The app gets 8080, with no warning.",
+  "expected": "The app reads its own 9000.",
+  "broken": "^8080 != 9000$",
+  "fixed": "^ok .*passed=1 failed=0",
+  "example_broken": "8080 != 9000\n\nlisted=0 picked=1 executed=1 passed=0 failed=1\n",
+  "example_fixed": "ok listed=0 picked=1 executed=1 passed=1 failed=0\n"
+}

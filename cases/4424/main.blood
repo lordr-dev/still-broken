@@ -1,0 +1,25 @@
+namespace repro
+
+@overflow(wrap)
+@inline(never)
+fn field(mut out: Vec<u16>, x: Vec<u16>, up: Vec<u16>, down: Vec<u16>) {
+    if x.len() != out.len() || up.len() != out.len() || down.len() != out.len() { return }
+    for i in 0..out.len() { out[i] = (x[i] << up[i]) >> down[i] }
+}
+
+@export("t_field")
+pub fn run(at: u32) -> u32 {
+    let x: Vec<u16> = Vec.filled(32, 7279u16)
+    let up: Vec<u16> = Vec.filled(32, 15u16)
+    let down: Vec<u16> = Vec.filled(32, 14u16)
+    up[0] = 14
+    down[0] = 13
+    let out: Vec<u16> = Vec.filled(32, 0u16)
+    field(mut out, x, up, down)
+    out[at.to_u64()].to_u32()
+}
+
+pub fn main() -> u8 needs { std.sys.Stdio } {
+    std.sys.Stdio.eprintln("native ${run(0)} ${run(1)} ${run(31)}")
+    0
+}

@@ -1,0 +1,31 @@
+namespace repro
+
+pub fn main() -> u8 needs { std.sys.Stdio } {
+    let ch: std.sync.Channel<u64> = std.sync.Channel.new(0)
+    let ms = std.time.millis(1)
+    let got: u64 = 0
+    provide { std.tasks.PoolTasks } {
+        scope {
+            let sender = fork {
+                for i in 0..1000 {
+                    try { std.tasks.sleep(ms)? } catch { std.tasks.Cancelled { .. } => () }
+                    let _ = ch.send(i)
+                }
+                std.sync.Channel.close(ch)
+            }
+            loop {
+                try {
+                    let _item = with_timeout(ms) { ch.recv()? }
+                    got += 1
+                } catch {
+                    std.tasks.Timeout { .. } => ()
+                    std.sync.ChannelClosed { .. } => break
+                }
+            }
+            sender.join_ok()
+        }
+    }
+    std.sync.Channel.release(move ch)
+    std.sys.Stdio.eprintln("received $got of 1000")
+    0
+}

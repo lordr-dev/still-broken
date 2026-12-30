@@ -1,0 +1,10 @@
+{
+  "issue": 9382,
+  "title": "A function calls itself instead of the package it wraps",
+  "summary": "A function that wraps one from a package, under a matching name, calls itself until the program crashes.",
+  "expected": "It calls the package and prints the escaped text.",
+  "broken": "possible stack overflow",
+  "fixed": "^\\[a &lt; b\\]$",
+  "example_broken": "blood crash: SIGSEGV (signal 11) addr=0x7ffe (possible stack overflow)\n",
+  "example_fixed": "[a &lt; b]\n"
+}

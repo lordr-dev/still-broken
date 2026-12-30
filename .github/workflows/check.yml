@@ -1,0 +1,59 @@
+name: Check new Blood releases
+on:
+  schedule:
+    - cron: "23 13 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["cases/**", "check.py", "page.html", ".github/workflows/check.yml"]
+
+permissions: {}
+
+concurrency:
+  group: check
+  cancel-in-progress: false
+
+jobs:
+  # Runs Blood and the test programs. It can read this repository and nothing more.
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    outputs:
+      results: ${{ steps.run.outputs.results }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -q && sudo apt-get install -y -q clang-18 lld-18 && sudo ln -sf /usr/bin/wasm-ld-18 /usr/local/bin/wasm-ld
+      - run: python3 -m unittest -v
+      - id: run
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 check.py
+          echo "results=$(gzip -9c results.json | base64 -w0)" >> "$GITHUB_OUTPUT"
+
+  # Saves the results and rebuilds the page. It never runs Blood.
+  publish:
+    needs: test
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - env:
+          RESULTS: ${{ needs.test.outputs.results }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf '%s' "$RESULTS" | base64 -d | gunzip > results.json
+          python3 check.py --page
+          git add results.json docs/index.html
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update results"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

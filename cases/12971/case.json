@@ -1,0 +1,10 @@
+{
+  "issue": 12971,
+  "title": "A copy changes after it was made",
+  "summary": "Code copies a list, then changes the original in the same expression. The copy shows the change.",
+  "expected": "The copy still holds 1.",
+  "broken": "^70 != 1$",
+  "fixed": "^ok .*passed=1 failed=0",
+  "example_broken": "70 != 1\n\nlisted=0 picked=1 executed=1 passed=0 failed=1\n",
+  "example_fixed": "ok listed=0 picked=1 executed=1 passed=1 failed=0\n"
+}

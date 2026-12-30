@@ -1,0 +1,10 @@
+{
+  "issue": 4415,
+  "title": "Messages vanish when a wait times out",
+  "summary": "A program sends 1,000 numbers and waits up to 1 ms for each. If the time runs out just as a number arrives, that number is thrown away.",
+  "expected": "All 1,000 arrive, five runs in a row.",
+  "broken": "received (?!1000 )\\d+ of 1000",
+  "fixed": "\\A(?=(?:[\\s\\S]*?received 1000 of 1000){5})(?![\\s\\S]*received (?!1000 )\\d+)",
+  "example_broken": "received 891 of 1000\nreceived 891 of 1000\nreceived 891 of 1000\nreceived 891 of 1000\nreceived 891 of 1000\n",
+  "example_fixed": "received 1000 of 1000\nreceived 1000 of 1000\nreceived 1000 of 1000\nreceived 1000 of 1000\nreceived 1000 of 1000\n"
+}

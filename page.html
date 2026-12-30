@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Still broken? Blood bugs, retested on every release</title>
+<meta name="description" content="A few bugs in the Blood programming language, retested on every release.">
+<style>
+@font-face { font-family: "Schibsted Grotesk"; font-weight: 400 900; src: url(schibsted-grotesk.woff2) format("woff2"); font-display: swap }
+:root { --ink: #1d2a24; --soft: #55635c; --line: #cbd5cf; --page: #f7faf8; --broken: #b4232c; --fixed: #0c6b45; --unknown: #6a6f6c }
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100% }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 17px/1.5 "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif }
+main { max-width: 900px; margin: 0 auto; padding: 40px 24px 64px }
+a { color: inherit; text-underline-offset: 3px }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px }
+h1 { font-size: clamp(38px, 8vw, 72px); line-height: 1; font-weight: 800; letter-spacing: -.03em; margin: 0 0 20px; text-wrap: balance }
+.intro { font-size: 19px; max-width: 58ch; margin: 0 0 8px }
+#newer { color: var(--broken); font-weight: 600 }
+article { border-top: 2px solid var(--ink); margin-top: 44px; padding-top: 16px }
+h2 { font-size: 25px; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; margin: 0 0 8px }
+article p { margin: 0 0 8px; max-width: 64ch }
+.runs { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(76px, 1fr)); gap: 3px; margin: 18px 0; padding: 0 }
+.runs li { padding: 7px 8px 8px; color: #fff; line-height: 1.2 }
+.runs .v { display: block; font-size: 14px }
+.runs .s { font-size: 15px; font-weight: 700 }
+.broken { background: var(--broken) }
+.fixed { background: var(--fixed) }
+.runs .unknown { background: transparent; color: var(--unknown); box-shadow: inset 0 0 0 2px var(--line) }
+.links a { margin-right: 4px }
+.links a + a { margin-left: 14px }
+summary { cursor: pointer; padding: 8px 0; text-decoration: underline; text-underline-offset: 3px }
+pre { margin: 4px 0 0; padding: 14px 16px; background: #e6eee9; overflow-x: auto; font: 14px/1.5 ui-monospace, Menlo, Consolas, monospace }
+footer { border-top: 2px solid var(--ink); margin-top: 56px; padding-top: 16px; color: var(--soft); max-width: 64ch }
+footer p { margin: 0 0 10px }
+@media (max-width: 560px) { main { padding: 28px 18px 48px } }
+</style>
+</head>
+<body>
+<main>
+<h1>{{HEADLINE}}</h1>
+<p class="intro">These are bugs people reported in <a href="https://github.com/anomalyco/blood">Blood</a>, a new programming language. Each one is retested on every release. The newest tested is {{NEWEST}}, from {{DATE}}.</p>
+<p id="newer" hidden></p>
+{{ROWS}}
+<footer>
+<p>"Broken" and "Works" each need a specific result from the test program. Anything else, such as a release that can't compile it, shows as "Couldn't run".</p>
+<p>Tests run on Linux x86-64 only. This is a small, hand-picked list, not a measure of Blood's quality. Blood is early pre-alpha and its team expects bugs.</p>
+<p>Unofficial, and not connected to Anomaly, who make Blood. <a href="https://github.com/rajprasad19/still-broken">Source code and results</a></p>
+</footer>
+</main>
+<script>
+fetch("https://api.github.com/repos/anomalyco/blood/releases/latest").then((r) => r.ok ? r.json() : null).then((r) => {
+  const parts = (v) => v.replace(/^v/, "").split(".").map(Number);
+  if (!r) return;
+  const a = parts(r.tag_name), b = parts("{{NEWEST}}");
+  const i = a.findIndex((n, k) => n !== b[k]);
+  if (i >= 0 && a[i] > b[i]) {
+    const p = document.getElementById("newer");
+    p.textContent = `Blood ${r.tag_name.slice(1)} is out and hasn't been tested here yet.`;
+    p.hidden = false;
+  }
+}).catch(() => {});
+</script>
+</body>
+</html>

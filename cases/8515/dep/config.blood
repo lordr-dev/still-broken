@@ -1,0 +1,6 @@
+namespace shared
+
+pub struct Config { pub port: u64 }
+
+pub const Config.DEFAULT_PORT: u64 = 8080
+pub fn Config.default_port() -> u64 { 8080 }

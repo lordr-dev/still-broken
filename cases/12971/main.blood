@@ -1,0 +1,12 @@
+namespace repro
+
+fn take_first(mut v: Vec<u64>) -> u64 {
+    v[0] = 70
+    0
+}
+
+test "index into a clone taken before the change" {
+    let v: Vec<u64> = [1, 2, 3]
+    let x = v.clone()[take_first(mut v)]
+    assert x == 1
+}

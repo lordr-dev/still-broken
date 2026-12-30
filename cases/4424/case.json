@@ -1,0 +1,10 @@
+{
+  "issue": 4424,
+  "title": "Browser builds get some arithmetic wrong",
+  "summary": "Shifting a list of small numbers left and then right gives a different answer in a WebAssembly release build than everywhere else.",
+  "expected": "6, 2 and 2, the same as the native build.",
+  "broken": "^wasm (?!6 2 2$)\\d+ \\d+ \\d+$",
+  "fixed": "^wasm 6 2 2$",
+  "example_broken": "wasm 14558 14558 14558\n",
+  "example_fixed": "wasm 6 2 2\n"
+}

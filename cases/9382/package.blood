@@ -1,0 +1,5 @@
+Package {
+    name: "repro"
+    entry: "repro.main"
+    deps: [ Dep { name: "html", source: .Blood, caps: [] } ]
+}

@@ -1,0 +1,10 @@
+{
+  "issue": 12461,
+  "title": "The error message blames a bracket that isn't there",
+  "summary": "Leave the braces off a match arm with two statements and the compiler tells you to look for an unclosed bracket. Nothing is unclosed.",
+  "expected": "It accepts the code, or gives an error that doesn't mention unclosed brackets.",
+  "broken": "look for an unclosed",
+  "fixed": "\\A(?![\\s\\S]*unclosed)[\\s\\S]*^(?:ok: check|\\[load\\] rejected syntax_error:)",
+  "example_broken": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`\n",
+  "example_fixed": "ok: check\n"
+}

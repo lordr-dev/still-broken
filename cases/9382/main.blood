@@ -1,0 +1,7 @@
+namespace repro
+
+pub fn repro.html.escape_text(s: str) -> str { "[${html.escape_text(s)}]" }
+
+pub fn main() {
+    provide { std.sys.Host } { std.sys.Stdio.eprintln(repro.html.escape_text("a < b")) }
+}

@@ -1,0 +1,11 @@
+namespace shared
+
+priv struct Config { port: u64 }
+
+priv const Config.DEFAULT_PORT: u64 = 9000
+priv fn Config.default_port() -> u64 { 9000 }
+
+test "own private config wins" {
+
+    assert Config.DEFAULT_PORT == 9000
+}

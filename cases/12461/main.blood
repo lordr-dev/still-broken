@@ -1,0 +1,12 @@
+namespace repro
+
+pub fn pick(x: Option<u64>) -> u64 {
+    match x {
+        .Some(v) =>
+            let y = v + 1
+            y
+        .None => 0
+    }
+}
+
+test "pick" { assert pick(.Some(1)) == 2 }
