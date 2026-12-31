@@ -46,7 +46,7 @@ footer p { margin: 0 0 10px }
 <p>A program sends 1,000 numbers and waits up to 1 ms for each. If the time runs out just as a number arrives, that number is thrown away.</p>
 <p><strong>Should be:</strong> All 1,000 arrive, five runs in a row.</p>
 <ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
-<p class="links"><a href="https://github.com/anomalyco/blood/issues/4415">Report #4415</a> (Open on GitHub) <a href="https://github.com/rajprasad19/still-broken/tree/main/cases/4415">Test program</a></p>
+<p class="links"><a href="https://github.com/anomalyco/blood/issues/4415">Report #4415</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/4415">Test program</a></p>
 <details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">ok: built repro.main -&gt; out
 received 982 of 1000
 received 988 of 1000
@@ -59,7 +59,7 @@ received 982 of 1000</pre></details>
 <p>Shifting a list of small numbers left and then right gives a different answer in a WebAssembly release build than everywhere else.</p>
 <p><strong>Should be:</strong> 6, 2 and 2, the same as the native build.</p>
 <ol class="runs"><li class="unknown"><span class="v">0.0.19</span> <span class="s">Couldn't run</span></li><li class="unknown"><span class="v">0.0.20</span> <span class="s">Couldn't run</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
-<p class="links"><a href="https://github.com/anomalyco/blood/issues/4424">Report #4424</a> (Open on GitHub) <a href="https://github.com/rajprasad19/still-broken/tree/main/cases/4424">Test program</a></p>
+<p class="links"><a href="https://github.com/anomalyco/blood/issues/4424">Report #4424</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/4424">Test program</a></p>
 <details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">ok: built repro -&gt; out.wasm
 wasm 14558 14558 14558</pre></details>
 </article>
@@ -68,7 +68,7 @@ wasm 14558 14558 14558</pre></details>
 <p>An app has a private setting of 9000. A package it uses has a public one with the same name set to 8080. The app gets 8080, with no warning.</p>
 <p><strong>Should be:</strong> The app reads its own 9000.</p>
 <ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
-<p class="links"><a href="https://github.com/anomalyco/blood/issues/8515">Report #8515</a> (Open on GitHub) <a href="https://github.com/rajprasad19/still-broken/tree/main/cases/8515">Test program</a></p>
+<p class="links"><a href="https://github.com/anomalyco/blood/issues/8515">Report #8515</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/8515">Test program</a></p>
 <details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">query-v2 test scope=workspace
 shared.own private config wins (depth 0, Direct) native
   fail cases=1: blood failure: assert failed in app:shared.own private config wins (app/main.blood:10)
@@ -82,7 +82,7 @@ listed=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0</pre></detail
 <p>A function that wraps one from a package, under a matching name, calls itself until the program crashes.</p>
 <p><strong>Should be:</strong> It calls the package and prints the escaped text.</p>
 <ol class="runs"><li class="unknown"><span class="v">0.0.19</span> <span class="s">Couldn't run</span></li><li class="unknown"><span class="v">0.0.20</span> <span class="s">Couldn't run</span></li><li class="unknown"><span class="v">0.0.21</span> <span class="s">Couldn't run</span></li><li class="unknown"><span class="v">0.0.22</span> <span class="s">Couldn't run</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
-<p class="links"><a href="https://github.com/anomalyco/blood/issues/9382">Report #9382</a> (Open on GitHub) <a href="https://github.com/rajprasad19/still-broken/tree/main/cases/9382">Test program</a></p>
+<p class="links"><a href="https://github.com/anomalyco/blood/issues/9382">Report #9382</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/9382">Test program</a></p>
 <details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">pkg: 1 verified dependencies
 blood crash: SIGSEGV (signal 11) addr=0x7ffc70806f88 (possible stack overflow)
 backtrace:
@@ -95,7 +95,7 @@ backtrace:
 <p>Leave the braces off a match arm with two statements and the compiler tells you to look for an unclosed bracket. Nothing is unclosed.</p>
 <p><strong>Should be:</strong> It accepts the code, or gives an error that doesn&#x27;t mention unclosed brackets.</p>
 <ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
-<p class="links"><a href="https://github.com/anomalyco/blood/issues/12461">Report #12461</a> (Open on GitHub) <a href="https://github.com/rajprasad19/still-broken/tree/main/cases/12461">Test program</a></p>
+<p class="links"><a href="https://github.com/anomalyco/blood/issues/12461">Report #12461</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/12461">Test program</a></p>
 <details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13
  --&gt; main.blood:6:13
   |
@@ -106,7 +106,7 @@ backtrace:
 <p>Code copies a list, then changes the original in the same expression. The copy shows the change.</p>
 <p><strong>Should be:</strong> The copy still holds 1.</p>
 <ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
-<p class="links"><a href="https://github.com/anomalyco/blood/issues/12971">Report #12971</a> (Open on GitHub) <a href="https://github.com/rajprasad19/still-broken/tree/main/cases/12971">Test program</a></p>
+<p class="links"><a href="https://github.com/anomalyco/blood/issues/12971">Report #12971</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/12971">Test program</a></p>
 <details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">query-v2 test scope=workspace
 repro.index into a clone taken before the change (depth 0, Direct) native
   fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change (main.blood:11)
@@ -120,7 +120,7 @@ listed=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0</pre></detail
 <p>Marking a function @inline is meant to affect speed only. Here it makes an error skip the fallback value written for it.</p>
 <p><strong>Should be:</strong> The fallback value, 7, is used either way.</p>
 <ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
-<p class="links"><a href="https://github.com/anomalyco/blood/issues/13023">Report #13023</a> (Open on GitHub) <a href="https://github.com/rajprasad19/still-broken/tree/main/cases/13023">Test program</a></p>
+<p class="links"><a href="https://github.com/anomalyco/blood/issues/13023">Report #13023</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/13023">Test program</a></p>
 <details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">query-v2 test scope=workspace
 repro.?? after a call to the @inline function (depth 0, Direct) native
   fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by &#x27;?&#x27; or &#x27;fail&#x27;
@@ -131,7 +131,7 @@ listed=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0</pre></detail
 <footer>
 <p>"Broken" and "Works" each need a specific result from the test program. Anything else, such as a release that can't compile it, shows as "Couldn't run".</p>
 <p>Tests run on Linux x86-64 only. This is a small, hand-picked list, not a measure of Blood's quality. Blood is early pre-alpha and its team expects bugs.</p>
-<p>Unofficial, and not connected to Anomaly, who make Blood. <a href="https://github.com/rajprasad19/still-broken">Source code and results</a></p>
+<p>Unofficial, and not connected to Anomaly, who make Blood. <a href="https://github.com/lordr-dev/still-broken">Source code and results</a></p>
 </footer>
 </main>
 <script>

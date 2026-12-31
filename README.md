@@ -2,7 +2,7 @@
 
 A few bugs in the [Blood](https://github.com/anomalyco/blood) programming language, retested on every release.
 
-**[See the results](https://rajprasad19.github.io/still-broken/)**
+**[See the results](https://lordr-dev.github.io/still-broken/)**
 
 Blood is early pre-alpha and ships almost every day, so a bug report can be out of date within hours. This answers one question for a short, hand-picked list: does it still happen?
 

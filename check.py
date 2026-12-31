@@ -146,7 +146,7 @@ def page(cases, results):
 <p>{e(c['summary'])}</p>
 <p><strong>Should be:</strong> {e(c['expected'])}</p>
 <ol class="runs">{cells}</ol>
-<p class="links"><a href="https://github.com/{BLOOD}/issues/{n}">Report #{n}</a> ({closed}) <a href="https://github.com/rajprasad19/still-broken/tree/main/cases/{n}">Test program</a></p>
+<p class="links"><a href="https://github.com/{BLOOD}/issues/{n}">Report #{n}</a> ({closed}) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/{n}">Test program</a></p>
 <details><summary>What Blood {e(newest)} printed</summary><pre tabindex="0">{e(now['output']) or 'Nothing.'}</pre></details>
 </article>""")
     template = (ROOT / "page.html").read_text()
