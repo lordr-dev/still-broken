@@ -39,37 +39,37 @@ footer p { margin: 0 0 10px }
 <body>
 <main>
 <h1>All 7 are still broken</h1>
-<p class="intro">These are bugs people reported in <a href="https://github.com/anomalyco/blood">Blood</a>, a new programming language. Each one is retested on every release. The newest tested is 0.0.28, from December 30, 2026.</p>
+<p class="intro">These are bugs people reported in <a href="https://github.com/anomalyco/blood">Blood</a>, a new programming language. Each one is retested on every release. The newest tested is 0.0.30, from January 1, 2027.</p>
 <p id="newer" hidden></p>
 <article>
 <h2>Messages vanish when a wait times out</h2>
 <p>A program sends 1,000 numbers and waits up to 1 ms for each. If the time runs out just as a number arrives, that number is thrown away.</p>
 <p><strong>Should be:</strong> All 1,000 arrive, five runs in a row.</p>
-<ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
+<ol class="runs"><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.29</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.30</span> <span class="s">Broken</span></li></ol>
 <p class="links"><a href="https://github.com/anomalyco/blood/issues/4415">Report #4415</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/4415">Test program</a></p>
-<details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">ok: built repro.main -&gt; out
-received 982 of 1000
-received 988 of 1000
-received 996 of 1000
-received 978 of 1000
-received 982 of 1000</pre></details>
+<details><summary>What Blood 0.0.30 printed</summary><pre tabindex="0">ok: built repro.main -&gt; out
+received 896 of 1000
+received 888 of 1000
+received 716 of 1000
+received 847 of 1000
+received 707 of 1000</pre></details>
 </article>
 <article>
 <h2>Browser builds get some arithmetic wrong</h2>
 <p>Shifting a list of small numbers left and then right gives a different answer in a WebAssembly release build than everywhere else.</p>
 <p><strong>Should be:</strong> 6, 2 and 2, the same as the native build.</p>
-<ol class="runs"><li class="unknown"><span class="v">0.0.19</span> <span class="s">Couldn't run</span></li><li class="unknown"><span class="v">0.0.20</span> <span class="s">Couldn't run</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
+<ol class="runs"><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.29</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.30</span> <span class="s">Broken</span></li></ol>
 <p class="links"><a href="https://github.com/anomalyco/blood/issues/4424">Report #4424</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/4424">Test program</a></p>
-<details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">ok: built repro -&gt; out.wasm
+<details><summary>What Blood 0.0.30 printed</summary><pre tabindex="0">ok: built repro -&gt; out.wasm
 wasm 14558 14558 14558</pre></details>
 </article>
 <article>
 <h2>A dependency silently replaces your private setting</h2>
 <p>An app has a private setting of 9000. A package it uses has a public one with the same name set to 8080. The app gets 8080, with no warning.</p>
 <p><strong>Should be:</strong> The app reads its own 9000.</p>
-<ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
+<ol class="runs"><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.29</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.30</span> <span class="s">Broken</span></li></ol>
 <p class="links"><a href="https://github.com/anomalyco/blood/issues/8515">Report #8515</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/8515">Test program</a></p>
-<details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">query-v2 test scope=workspace
+<details><summary>What Blood 0.0.30 printed</summary><pre tabindex="0">query-v2 test scope=workspace
 shared.own private config wins (depth 0, Direct) native
   fail cases=1: blood failure: assert failed in app:shared.own private config wins (app/main.blood:10)
 8080 != 9000
@@ -81,22 +81,22 @@ listed=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0</pre></detail
 <h2>A function calls itself instead of the package it wraps</h2>
 <p>A function that wraps one from a package, under a matching name, calls itself until the program crashes.</p>
 <p><strong>Should be:</strong> It calls the package and prints the escaped text.</p>
-<ol class="runs"><li class="unknown"><span class="v">0.0.19</span> <span class="s">Couldn't run</span></li><li class="unknown"><span class="v">0.0.20</span> <span class="s">Couldn't run</span></li><li class="unknown"><span class="v">0.0.21</span> <span class="s">Couldn't run</span></li><li class="unknown"><span class="v">0.0.22</span> <span class="s">Couldn't run</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
+<ol class="runs"><li class="unknown"><span class="v">0.0.21</span> <span class="s">Couldn't run</span></li><li class="unknown"><span class="v">0.0.22</span> <span class="s">Couldn't run</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.29</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.30</span> <span class="s">Broken</span></li></ol>
 <p class="links"><a href="https://github.com/anomalyco/blood/issues/9382">Report #9382</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/9382">Test program</a></p>
-<details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">pkg: 1 verified dependencies
-blood crash: SIGSEGV (signal 11) addr=0x7ffc70806f88 (possible stack overflow)
+<details><summary>What Blood 0.0.30 printed</summary><pre tabindex="0">pkg: 1 verified dependencies
+blood crash: SIGSEGV (signal 11) addr=0x7ffea1855f98 (possible stack overflow)
 backtrace:
-  #0 repro_repro.html.escape_text (0x563e763571eb)
-  #1 repro_repro.html.escape_text (0x563e76357218)
+  #0 repro_repro.html.escape_text (0x56439e508e0b)
+  #1 repro_repro.html.escape_text (0x56439e508e38)
   [... 1023 frames repeated ...]</pre></details>
 </article>
 <article>
 <h2>The error message blames a bracket that isn&#x27;t there</h2>
 <p>Leave the braces off a match arm with two statements and the compiler tells you to look for an unclosed bracket. Nothing is unclosed.</p>
 <p><strong>Should be:</strong> It accepts the code, or gives an error that doesn&#x27;t mention unclosed brackets.</p>
-<ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
+<ol class="runs"><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.29</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.30</span> <span class="s">Broken</span></li></ol>
 <p class="links"><a href="https://github.com/anomalyco/blood/issues/12461">Report #12461</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/12461">Test program</a></p>
-<details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13
+<details><summary>What Blood 0.0.30 printed</summary><pre tabindex="0">[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13
  --&gt; main.blood:6:13
   |
 6 |             let y = v + 1</pre></details>
@@ -105,9 +105,9 @@ backtrace:
 <h2>A copy changes after it was made</h2>
 <p>Code copies a list, then changes the original in the same expression. The copy shows the change.</p>
 <p><strong>Should be:</strong> The copy still holds 1.</p>
-<ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
+<ol class="runs"><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.29</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.30</span> <span class="s">Broken</span></li></ol>
 <p class="links"><a href="https://github.com/anomalyco/blood/issues/12971">Report #12971</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/12971">Test program</a></p>
-<details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">query-v2 test scope=workspace
+<details><summary>What Blood 0.0.30 printed</summary><pre tabindex="0">query-v2 test scope=workspace
 repro.index into a clone taken before the change (depth 0, Direct) native
   fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change (main.blood:11)
 70 != 1
@@ -119,9 +119,9 @@ listed=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0</pre></detail
 <h2>A speed hint changes what the program does</h2>
 <p>Marking a function @inline is meant to affect speed only. Here it makes an error skip the fallback value written for it.</p>
 <p><strong>Should be:</strong> The fallback value, 7, is used either way.</p>
-<ol class="runs"><li class="broken"><span class="v">0.0.19</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.20</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li></ol>
+<ol class="runs"><li class="broken"><span class="v">0.0.21</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.22</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.23</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.24</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.25</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.26</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.27</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.28</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.29</span> <span class="s">Broken</span></li><li class="broken"><span class="v">0.0.30</span> <span class="s">Broken</span></li></ol>
 <p class="links"><a href="https://github.com/anomalyco/blood/issues/13023">Report #13023</a> (Open on GitHub) <a href="https://github.com/lordr-dev/still-broken/tree/main/cases/13023">Test program</a></p>
-<details><summary>What Blood 0.0.28 printed</summary><pre tabindex="0">query-v2 test scope=workspace
+<details><summary>What Blood 0.0.30 printed</summary><pre tabindex="0">query-v2 test scope=workspace
 repro.?? after a call to the @inline function (depth 0, Direct) native
   fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by &#x27;?&#x27; or &#x27;fail&#x27;
 
@@ -138,7 +138,7 @@ listed=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0</pre></detail
 fetch("https://api.github.com/repos/anomalyco/blood/releases/latest").then((r) => r.ok ? r.json() : null).then((r) => {
   const parts = (v) => v.replace(/^v/, "").split(".").map(Number);
   if (!r) return;
-  const a = parts(r.tag_name), b = parts("0.0.28");
+  const a = parts(r.tag_name), b = parts("0.0.30");
   const i = a.findIndex((n, k) => n !== b[k]);
   if (i >= 0 && a[i] > b[i]) {
     const p = document.getElementById("newer");

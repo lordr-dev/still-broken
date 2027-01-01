@@ -330,6 +330,72 @@
     }
    },
    "date": "2026-12-30"
+  },
+  "0.0.29": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 805 of 1000\nreceived 864 of 1000\nreceived 896 of 1000\nreceived 883 of 1000\nreceived 913 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: 1 verified dependencies\nblood crash: SIGSEGV (signal 11) addr=0x7fff43e3bfb8 (possible stack overflow)\nbacktrace:\n  #0 repro_repro.html.escape_text (0x557b0850ae0b)\n  #1 repro_repro.html.escape_text (0x557b0850ae38)\n  [... 1023 frames repeated ...]",
+     "state": "broken"
+    }
+   },
+   "date": "2026-12-31"
+  },
+  "0.0.30": {
+   "cases": {
+    "12461": {
+     "output": "[load] rejected syntax_error: `let` cannot start here, so something above it is unfinished: look for an unclosed `(`, `[` or `{` (main.blood) at main.blood:6:13\n --> main.blood:6:13\n  |\n6 |             let y = v + 1",
+     "state": "broken"
+    },
+    "12971": {
+     "output": "query-v2 test scope=workspace\nrepro.index into a clone taken before the change (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in repro:repro.index into a clone taken before the change (main.blood:11)\n70 != 1\n\n  rerun: blood test 'repro.index into a clone taken before the change' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "13023": {
+     "output": "query-v2 test scope=workspace\nrepro.?? after a call to the @inline function (depth 0, Direct) native\n  fail cases=1: blood failure: test repro.?? after a call to the @inline function returned error repro.Bad (tag 1), propagated by '?' or 'fail'\n\n  rerun: blood test 'repro.?? after a call to the @inline function' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "4415": {
+     "output": "ok: built repro.main -> out\nreceived 896 of 1000\nreceived 888 of 1000\nreceived 716 of 1000\nreceived 847 of 1000\nreceived 707 of 1000",
+     "state": "broken"
+    },
+    "4424": {
+     "output": "ok: built repro -> out.wasm\nwasm 14558 14558 14558",
+     "state": "broken"
+    },
+    "8515": {
+     "output": "query-v2 test scope=workspace\nshared.own private config wins (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in app:shared.own private config wins (app/main.blood:10)\n8080 != 9000\n\n  rerun: blood test 'shared.own private config wins' --engine native\nlisted=0 picked=1 executed=1 passed=0 failed=1 skipped=0 refused=0",
+     "state": "broken"
+    },
+    "9382": {
+     "output": "pkg: 1 verified dependencies\nblood crash: SIGSEGV (signal 11) addr=0x7ffea1855f98 (possible stack overflow)\nbacktrace:\n  #0 repro_repro.html.escape_text (0x56439e508e0b)\n  #1 repro_repro.html.escape_text (0x56439e508e38)\n  [... 1023 frames repeated ...]",
+     "state": "broken"
+    }
+   },
+   "date": "2027-01-01"
   }
  }
 }
